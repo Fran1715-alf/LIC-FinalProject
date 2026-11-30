@@ -1,11 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LIC - Project</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de El Salvador</title>
+
+  <!-- Estilos de Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  >
+
+  <style>
+    #mapa {
+      width: 100%;
+      height: 600px;
+    }
+  </style>
 </head>
 <body>
-    
+  <h1>Departamentos de El Salvador</h1>
+
+  <!-- Aquí se dibujará el mapa -->
+  <div id="mapa"></div>
+
+  <!-- Biblioteca Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    // Crear el mapa y ubicarlo inicialmente en El Salvador.
+    const mapa = L.map("mapa").setView([13.7, -89.2], 8);
+
+    // Agregar el mapa de fondo.
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(mapa);
+
+    // Leer el archivo GeoJSON.
+    fetch("./data/sv.json")
+      .then(respuesta => {
+        if (!respuesta.ok) {
+          throw new Error("No se pudo cargar el archivo sv.json");
+        }
+        return respuesta.json();
+      })
+      .then(datos => {
+        // Dibujar los departamentos.
+        const departamentos = L.geoJSON(datos, {
+          style: {
+            color: "#004aad",
+            weight: 2,
+            fillColor: "#51a2ff",
+            fillOpacity: 0.45
+          },
+          onEachFeature: (departamento, capa) => {
+            // Mostrar el nombre al hacer clic.
+            capa.bindPopup(departamento.properties.name);
+          }
+        }).addTo(mapa);
+
+        // Ajustar la vista para mostrar todos los departamentos.
+        mapa.fitBounds(departamentos.getBounds());
+      })
+      .catch(error => {
+        console.error(error);
+        alert("No se pudo cargar el mapa. Revisa la consola.");
+      });
+  </script>
 </body>
 </html>

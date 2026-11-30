@@ -1,0 +1,168 @@
+{
+  "descripcion": "Información de siete departamentos de El Salvador para utilizar junto al archivo sv.json.",
+  "nota_territorial": "Desde 2024, los antiguos municipios son distritos agrupados en municipios nuevos. Las fiestas indicadas corresponden a la cabecera departamental; sus programas pueden variar cada año.",
+  "anio_censo": 2024,
+  "fuentes_generales": {
+    "poblacion": "https://censo2024.bcr.gob.sv/wp-content/uploads/tablas-geoportal/2025/Informe%20_VII_Censo_de_Poblacion_y_VI_de_Vivienda_marzo_2025.pdf",
+    "municipios": "https://asamblea.gob.sv/node/12806",
+    "superficie": "https://investsalvador.com/es/regions"
+  },
+  "departamentos": [
+    {
+      "id": "SVCU",
+      "nombre": "Cuscatlán",
+      "cabecera_departamental": "Cojutepeque",
+      "municipio_de_cabecera": "Cuscatlán Sur",
+      "extension_km2_aproximada": 756,
+      "habitantes": 244901,
+      "municipios": ["Cuscatlán Norte", "Cuscatlán Sur"],
+      "fiestas_patronales": {"localidad": "Cojutepeque", "fecha_principal": "20 de enero", "celebracion": "San Sebastián", "nota": "Las actividades se celebran en enero y su programación puede variar."},
+      "historia": ["El departamento fue creado el 22 de mayo de 1835.", "Suchitoto fue su primera cabecera departamental; posteriormente la cabecera pasó a Cojutepeque."],
+      "lugares_turisticos": [
+        {"nombre": "Suchitoto", "tipo": "ciudad histórica", "descripcion": "Conocida por sus calles coloniales y actividades culturales."},
+        {"nombre": "Lago Suchitlán", "tipo": "embalse", "descripcion": "Embalse del río Lempa compartido con otros departamentos."},
+        {"nombre": "Cerro Las Pavas", "tipo": "cerro", "descripcion": "Cerro de Cojutepeque conocido por su mirador y santuario."}
+      ],
+      "personajes": [
+        {"nombre": "Alejandro Cotto", "ocupacion": "Cineasta y gestor cultural", "relacion": "Nació en Suchitoto."},
+        {"nombre": "Juan Cotto", "ocupacion": "Poeta", "relacion": "Nació en Cojutepeque."}
+      ],
+      "fuentes": ["https://www.municipiosdeelsalvador.com/cuscatlan", "https://biblioteca.utec.edu.sv/siab/virtual/tesis/941000647.pdf", "https://www.asamblea.gob.sv/sites/default/files/2021-10/tomo-2.pdf"]
+    },
+    {
+      "id": "SVUS",
+      "nombre": "Usulután",
+      "cabecera_departamental": "Usulután",
+      "municipio_de_cabecera": "Usulután Este",
+      "extension_km2_aproximada": 2130,
+      "habitantes": 325494,
+      "municipios": ["Usulután Norte", "Usulután Este", "Usulután Oeste"],
+      "fiestas_patronales": {"localidad": "Usulután", "fecha_principal": "25 de noviembre", "celebracion": "Santa Catarina de Alejandría", "nota": "Las actividades se celebran en noviembre y su programación puede variar."},
+      "historia": ["El departamento fue creado el 22 de junio de 1865, al separarse de San Miguel.", "Su historia económica está relacionada con la agricultura, incluyendo el cultivo del café."],
+      "lugares_turisticos": [
+        {"nombre": "Bahía de Jiquilisco", "tipo": "bahía", "descripcion": "Zona de manglares, esteros e islas de importancia para la biodiversidad."},
+        {"nombre": "Laguna de Alegría", "tipo": "laguna", "descripcion": "Laguna de origen volcánico en el cráter del volcán Tecapa."},
+        {"nombre": "Volcán Tecapa", "tipo": "volcán", "descripcion": "Volcán situado cerca de Alegría."},
+        {"nombre": "Volcán de Usulután", "tipo": "volcán", "descripcion": "Formación volcánica característica del departamento."},
+        {"nombre": "Alegría", "tipo": "distrito", "descripcion": "Conocido por su clima, viveros y paisajes."}
+      ],
+      "personajes": [
+        {"nombre": "Alberto Masferrer", "ocupacion": "Escritor, periodista y pensador", "relacion": "Nació en Alegría, entonces conocida como Tecapa."},
+        {"nombre": "Álvaro Torres", "ocupacion": "Cantautor", "relacion": "Nació en Hacienda Nueva, Concepción Batres."}
+      ],
+      "fuentes": ["https://asamblea.gob.sv/sites/default/files/2021-10/Anuario2015-2016_tomo_II.pdf", "https://www.laprensagrafica.com/elsalvador/El-sabado-inicia-la-fiesta-en-Usulutan-20171115-0089.html", "https://www.alvarotorres.com/artist/alvarotorres/"]
+    },
+    {
+      "id": "SVSM",
+      "nombre": "San Miguel",
+      "cabecera_departamental": "San Miguel",
+      "municipio_de_cabecera": "San Miguel Centro",
+      "extension_km2_aproximada": 2077,
+      "habitantes": 447634,
+      "municipios": ["San Miguel Norte", "San Miguel Centro", "San Miguel Oeste"],
+      "fiestas_patronales": {"localidad": "San Miguel", "fecha_principal": "21 de noviembre", "celebracion": "Virgen de la Paz", "nota": "En noviembre se celebra también el Carnaval de San Miguel."},
+      "historia": ["El departamento fue creado el 12 de junio de 1824.", "En 1865 se separaron de su territorio los departamentos de Usulután y La Unión."],
+      "lugares_turisticos": [
+        {"nombre": "Volcán Chaparrastique", "tipo": "volcán", "descripcion": "También llamado volcán de San Miguel, es un símbolo del departamento."},
+        {"nombre": "Laguna El Jocotal", "tipo": "laguna", "descripcion": "Humedal importante para aves y otras especies."},
+        {"nombre": "Playa El Cuco", "tipo": "playa", "descripcion": "Playa turística de la costa migueleña."},
+        {"nombre": "Catedral Basílica Nuestra Señora de la Paz", "tipo": "patrimonio religioso", "descripcion": "Edificio religioso de la ciudad de San Miguel."}
+      ],
+      "personajes": [{"nombre": "Miguel Álvarez Castro", "ocupacion": "Poeta y político", "relacion": "Vinculado con San Miguel y el período de la independencia centroamericana."}],
+      "fuentes": ["https://oldri.ues.edu.sv/id/eprint/23576/1/HISTORIA%20DE%20LAS%20TRADICIONES%20POPULARES%20DE%20LA%20CIUDAD%20DE%20SAN%20MIGUEL.pdf", "https://es.wikipedia.org/wiki/Miguel_%C3%81lvarez_Castro"]
+    },
+    {
+      "id": "SVUN",
+      "nombre": "La Unión",
+      "cabecera_departamental": "La Unión",
+      "municipio_de_cabecera": "La Unión Sur",
+      "extension_km2_aproximada": 2074,
+      "habitantes": 224375,
+      "municipios": ["La Unión Norte", "La Unión Sur"],
+      "fiestas_patronales": {"localidad": "La Unión", "fecha_principal": "8 de diciembre", "celebracion": "Inmaculada Concepción", "nota": "La programación puede variar cada año."},
+      "historia": ["El departamento fue creado en 1865.", "Su ubicación junto al golfo de Fonseca le dio importancia para la navegación y el comercio marítimo."],
+      "lugares_turisticos": [
+        {"nombre": "Golfo de Fonseca", "tipo": "golfo", "descripcion": "Espacio marítimo compartido por El Salvador, Honduras y Nicaragua."},
+        {"nombre": "Volcán de Conchagua", "tipo": "volcán", "descripcion": "Conocido por sus vistas hacia el golfo."},
+        {"nombre": "Mirador Espíritu de la Montaña", "tipo": "mirador", "descripcion": "Ofrece vistas de las islas y el golfo de Fonseca."},
+        {"nombre": "Isla Meanguera del Golfo", "tipo": "isla", "descripcion": "Destino insular del golfo de Fonseca."},
+        {"nombre": "Playa El Tamarindo", "tipo": "playa", "descripcion": "Playa de la zona oriental."},
+        {"nombre": "Playa Las Tunas", "tipo": "playa", "descripcion": "Playa de la zona oriental."}
+      ],
+      "personajes": [
+        {"nombre": "Hugo Lindo", "ocupacion": "Poeta, novelista y diplomático", "relacion": "Nació en La Unión."},
+        {"nombre": "Napoleón Viera Altamirano", "ocupacion": "Periodista", "relacion": "Nació en La Unión y fundó El Diario de Hoy."},
+        {"nombre": "José María Lemus", "ocupacion": "Militar y expresidente", "relacion": "Nació en La Unión."}
+      ],
+      "fuentes": ["https://historico.elsalvador.com/historico/784290/la-union-celebra-patrona-inmaculada-concepcion-maria.html", "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_%28El_Salvador%29"]
+    },
+    {
+      "id": "SVMO",
+      "nombre": "Morazán",
+      "cabecera_departamental": "San Francisco Gotera",
+      "municipio_de_cabecera": "Morazán Sur",
+      "extension_km2_aproximada": 1447,
+      "habitantes": 169784,
+      "municipios": ["Morazán Norte", "Morazán Sur"],
+      "fiestas_patronales": {"localidad": "San Francisco Gotera", "fecha_principal": "4 de octubre", "celebracion": "San Francisco de Asís", "nota": "Las fiestas religiosas son a principios de octubre; también hay fiestas titulares en noviembre."},
+      "historia": ["Fue creado en 1875 con el nombre de Gotera y posteriormente recibió el nombre de Morazán.", "En diciembre de 1981, durante la guerra civil, fuerzas militares perpetraron la masacre de El Mozote y lugares aledaños."],
+      "lugares_turisticos": [
+        {"nombre": "Río Sapo", "tipo": "río", "descripcion": "Conocido por sus aguas y paisajes naturales."},
+        {"nombre": "Llano del Muerto", "tipo": "zona natural", "descripcion": "Zona de montaña con ríos y cascadas."},
+        {"nombre": "Perquín", "tipo": "distrito", "descripcion": "Destino de montaña vinculado a la Ruta de la Paz."},
+        {"nombre": "Museo de la Revolución", "tipo": "museo", "descripcion": "Museo de Perquín relacionado con la memoria de la guerra civil."},
+        {"nombre": "Cueva del Espíritu Santo", "tipo": "sitio arqueológico", "descripcion": "Sitio de Corinto conocido por sus pinturas rupestres."},
+        {"nombre": "El Mozote", "tipo": "sitio histórico", "descripcion": "Lugar de memoria de la guerra civil."}
+      ],
+      "personajes": [
+        {"nombre": "Rufina Amaya", "ocupacion": "Testigo y sobreviviente", "relacion": "Su testimonio ayudó a dar a conocer la masacre de El Mozote."},
+        {"nombre": "Fidel Sánchez Hernández", "ocupacion": "Militar y expresidente", "relacion": "Nació en El Divisadero."}
+      ],
+      "fuentes": ["https://www.cortedecuentas.gob.sv/phocadownload/trsp/resultdoProcsofiscalzcion/SentenciasDefinitivasEjecutoriadas/2019/CAM-II/II-JC-32-2014.pdf", "https://www.unab.edu.sv/wp-content/uploads/2016/12/INVESTIGACION/11-INFORME-FINAL-ECONOMIA-2010-SAN-MIGUEL.pdf"]
+    },
+    {
+      "id": "SVSV",
+      "nombre": "San Vicente",
+      "cabecera_departamental": "San Vicente",
+      "municipio_de_cabecera": "San Vicente Sur",
+      "extension_km2_aproximada": 1184,
+      "habitantes": 161857,
+      "municipios": ["San Vicente Norte", "San Vicente Sur"],
+      "fiestas_patronales": {"localidad": "San Vicente", "fecha_principal": "26 de diciembre", "celebracion": "San Vicente Abad y Mártir", "nota": "Las actividades se celebran en diciembre y su programación puede variar."},
+      "historia": ["El departamento fue creado el 12 de junio de 1824.", "La ciudad de San Vicente fue fundada el 26 de diciembre de 1635 y fue capital del Estado de El Salvador entre 1834 y 1840."],
+      "lugares_turisticos": [
+        {"nombre": "Volcán Chinchontepec", "tipo": "volcán", "descripcion": "También llamado volcán de San Vicente; es compartido con La Paz."},
+        {"nombre": "Laguna de Apastepeque", "tipo": "laguna", "descripcion": "Cuerpo de agua situado en el norte del departamento."},
+        {"nombre": "Río Lempa", "tipo": "río", "descripcion": "Río importante que limita sectores del departamento."},
+        {"nombre": "San Sebastián", "tipo": "distrito", "descripcion": "Conocido por sus textiles artesanales."},
+        {"nombre": "Torre de San Vicente", "tipo": "monumento", "descripcion": "Construcción representativa de la cabecera."}
+      ],
+      "personajes": [{"nombre": "Arquímedes Cruz", "ocupacion": "Poeta, escritor y músico", "relacion": "Nació en San Sebastián, San Vicente."}],
+      "fuentes": ["https://repositorio.ues.edu.sv/bitstreams/212b89a6-daef-4eaa-8db6-08a3f07904a8/download", "https://www.caritas.sv/nuestro-trabajo/documentos/educativos/29-diagnostico-ambiental-participativo-del-municipio-de-san-vicente-sept-2012/file", "https://es.wikipedia.org/wiki/Arqu%C3%ADmedes_Cruz"]
+    },
+    {
+      "id": "SVCA",
+      "nombre": "Cabañas",
+      "cabecera_departamental": "Sensuntepeque",
+      "municipio_de_cabecera": "Cabañas Este",
+      "extension_km2_aproximada": 1104,
+      "habitantes": 143049,
+      "municipios": ["Cabañas Este", "Cabañas Oeste"],
+      "fiestas_patronales": {"localidad": "Sensuntepeque", "fecha_principal": "4 de diciembre", "celebracion": "Santa Bárbara", "nota": "Las actividades se realizan entre finales de noviembre y principios de diciembre."},
+      "historia": ["El departamento fue creado el 10 de febrero de 1873 y su cabecera ha sido Sensuntepeque.", "Su nombre honra a José Trinidad Cabañas, militar y político hondureño."],
+      "lugares_turisticos": [
+        {"nombre": "Ilobasco", "tipo": "distrito", "descripcion": "Conocido por su cerámica y figuras de barro en miniatura."},
+        {"nombre": "Río Lempa", "tipo": "río", "descripcion": "Importante río que pasa por la región."},
+        {"nombre": "Embalse Cerrón Grande", "tipo": "embalse", "descripcion": "Cuerpo de agua compartido con otros departamentos."},
+        {"nombre": "Presa 5 de Noviembre", "tipo": "presa", "descripcion": "Infraestructura hidroeléctrica sobre el río Lempa."},
+        {"nombre": "Cerro La Cruz", "tipo": "cerro", "descripcion": "Atractivo natural de Cabañas."},
+        {"nombre": "Cerro Ocotillo", "tipo": "cerro", "descripcion": "Atractivo natural de Cabañas."}
+      ],
+      "personajes": [
+        {"nombre": "Maura Echeverría", "ocupacion": "Poeta y escritora", "relacion": "Nació en Sensuntepeque."},
+        {"nombre": "Enrique Hoyos", "ocupacion": "Poeta, periodista y político", "relacion": "Nació en Ilobasco."}
+      ],
+      "fuentes": ["https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1430359", "https://elsalvador.travel/esp/cabanas/", "https://www.diariocolatino.com/festival-centroamericano-reconoce-obra-literaria-de-maura-echeverria/"]
+    }
+  ]
+}
